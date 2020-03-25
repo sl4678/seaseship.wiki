@@ -1,5 +1,5 @@
 ### COVID-19: Makers Collaborative
-Interested in joining a hackathon to build technology that will help the COVID-19 pandemic response? 
+Interested in joining a hackathon to build technology that will help the COVID-19 pandemic response? 
 
 Looking for: Builders – technologists such as engineers, back-end and front-end software developers, data scientists; product managers, UX designers who wish to contribute. 
 
