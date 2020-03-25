@@ -1,4 +1,4 @@
-Welcome to the seaseship wiki!
+Welcome to the <a href="https://entrepreneurship.engineering.columbia.edu">SEAS E-Ship</a> `COVID-19 Design Challenge`! 
 
 Purpose: 
 * To collate, organize, and tag relevant information/best resources
