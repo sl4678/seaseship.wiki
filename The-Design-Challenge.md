@@ -1,6 +1,4 @@
-# The Design Challenge 
-
-### _What can students do to support each other and more vulnerable populations?_
+### _What can we do to support each other and more vulnerable populations?_
 
 ### Overview
 The Columbia Community is coming together to address challenges posed by COVID-19. We invite students, postdocs, faculty, and staff from all schools to participate in this design challenge. 
